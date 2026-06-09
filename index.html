@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>RPG com Cookies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎮 Criador de Personagem RPG</h1>
+
+  <div class="container">
+    <input type="text" id="nome" placeholder="Nome do personagem">
+
+    <select id="classe">
+      <option value="">Escolha a classe</option>
+      <option value="Guerreiro">🗡️ Guerreiro</option>
+      <option value="Mago">🔮 Mago</option>
+      <option value="Arqueiro">🏹 Arqueiro</option>
+    </select>
+
+    <button onclick="salvarPersonagem()">Salvar Personagem</button>
+    <button onclick="apagarCookies()">Apagar Dados</button>
+
+    <div class="personagem" id="resultado"></div>
+  </div>
+
+  <script href="script.js"></script>
+</body>
+</html>
